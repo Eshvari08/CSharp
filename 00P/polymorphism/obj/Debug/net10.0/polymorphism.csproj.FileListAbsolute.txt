@@ -1,0 +1,14 @@
+C:\TAP\Dotnet\basic.NET\00P\polymorphism\bin\Debug\net10.0\polymorphism.exe
+C:\TAP\Dotnet\basic.NET\00P\polymorphism\bin\Debug\net10.0\polymorphism.deps.json
+C:\TAP\Dotnet\basic.NET\00P\polymorphism\bin\Debug\net10.0\polymorphism.runtimeconfig.json
+C:\TAP\Dotnet\basic.NET\00P\polymorphism\bin\Debug\net10.0\polymorphism.dll
+C:\TAP\Dotnet\basic.NET\00P\polymorphism\bin\Debug\net10.0\polymorphism.pdb
+C:\TAP\Dotnet\basic.NET\00P\polymorphism\obj\Debug\net10.0\polymorphism.GeneratedMSBuildEditorConfig.editorconfig
+C:\TAP\Dotnet\basic.NET\00P\polymorphism\obj\Debug\net10.0\polymorphism.AssemblyInfoInputs.cache
+C:\TAP\Dotnet\basic.NET\00P\polymorphism\obj\Debug\net10.0\polymorphism.AssemblyInfo.cs
+C:\TAP\Dotnet\basic.NET\00P\polymorphism\obj\Debug\net10.0\polymorphism.csproj.CoreCompileInputs.cache
+C:\TAP\Dotnet\basic.NET\00P\polymorphism\obj\Debug\net10.0\polymorphism.dll
+C:\TAP\Dotnet\basic.NET\00P\polymorphism\obj\Debug\net10.0\refint\polymorphism.dll
+C:\TAP\Dotnet\basic.NET\00P\polymorphism\obj\Debug\net10.0\polymorphism.pdb
+C:\TAP\Dotnet\basic.NET\00P\polymorphism\obj\Debug\net10.0\polymorphism.genruntimeconfig.cache
+C:\TAP\Dotnet\basic.NET\00P\polymorphism\obj\Debug\net10.0\ref\polymorphism.dll
